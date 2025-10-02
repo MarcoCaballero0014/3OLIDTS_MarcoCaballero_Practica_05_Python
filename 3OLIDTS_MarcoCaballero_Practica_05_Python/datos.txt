@@ -1,0 +1,7 @@
+Nombres: Fernanda Anahi
+Apellidos: Pareja Torrez 
+Edad: 18 anos
+Estatura: 1.65 cm
+Telefono: 9614795604
+Genero: Mujer
+
